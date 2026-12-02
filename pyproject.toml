@@ -7,7 +7,7 @@ name = "agent-framework-mlx"
 version = "0.7.0"
 description = "MLX integration for the Agent Framework"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [
     { name = "Filip W", email = "contact@strathweb.com" },
@@ -18,9 +18,9 @@ classifiers = [
     "Operating System :: MacOS :: MacOS X",
 ]
 dependencies = [
-    "agent-framework-core==1.12.1",
-    "mlx-lm==0.31.3",
-    "mlx==0.32.0",
+    "agent-framework-core>=1.12.1,<=1.26.0",
+    "mlx-lm>=0.32.2",
+    "mlx>=0.32.5",
     "pydantic>=2.0.0",
 ]
 
